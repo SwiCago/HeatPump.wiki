@@ -1,6 +1,7 @@
 # Structure
 
 BYTE NUMBER | BYTE TYPE
+--- | ---
 00 | Always 0xFC
 01 | Get (0x42) or Set (0x62)
 02 | Always 0x01
