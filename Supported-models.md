@@ -12,6 +12,6 @@ Mini split on shared compressor<br/>
 North America - [MXZ-8C48NAHZ](http://meus1.mylinkdrive.com/item/MXZ-8C48NAHZ.html) (8 zone outdoor unit)
 
 Europe (Spain) - PEAD - RP100 - JA(L) (Horizontal Ducted Unit) <br/>
-Australia - MSZ-GE80VA2 ("Split system" - Wall unit)<br/>
-Australia - MUZ-GE80VA2 ("Split system" - Outside unit)<br/>
+Australia - MSZ-GE80VA2 (Wall unit)<br/>
+Australia - MUZ-GE80VA2 (Outdoor unit)<br/>
 Australia - MSZ-GE35VAD <br/>
