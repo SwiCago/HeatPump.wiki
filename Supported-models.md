@@ -1,6 +1,7 @@
 Supported models
 
-Here are a list that are 100% known to work. Other most likely work as well. If you have tested and can confirm it working please list in issue #13
+Here are a list that are 100% known to work. Other most likely work as well. If you have tested and can confirm it working please list in [issue #13](https://github.com/SwiCago/HeatPump/issues/13)
+
 North America - [MSZ-FH](http://meus1.mylinkdrive.com/item/MSZ-FH06NA.html) (Wall unit)
 North America - [SEZ-KD](http://meus1.mylinkdrive.com/item/SEZ-KD09NA4R1.TH.html)  (Horizontal Ducted unit)
 Mini split on shared compressor
