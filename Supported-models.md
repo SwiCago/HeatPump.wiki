@@ -5,7 +5,7 @@ Here are a list that are 100% known to work. Other most likely work as well. If 
 The following webpage may help find your exact unit type
 http://meus1.mylinkdrive.com/index.html
 
-North America - [MSZ-GL](http://meus1.mylinkdrive.com/item/MSZ-GL06NA-U1.html) <br/>
+North America - [MSZ-GL](http://meus1.mylinkdrive.com/item/MSZ-GL06NA-U1.html) (Wall Unit) <br/>
 North America - [MSZ-FH](http://meus1.mylinkdrive.com/item/MSZ-FH06NA.html) (Wall unit) <br/>
 North America - [SEZ-KD](http://meus1.mylinkdrive.com/item/SEZ-KD09NA4R1.TH.html)  (Horizontal Ducted unit) <br/>
 North America - [MXZ-8C48NAHZ](http://meus1.mylinkdrive.com/item/MXZ-8C48NAHZ.html) (8 zone outdoor unit) <br/>
