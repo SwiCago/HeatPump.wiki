@@ -1,29 +1,29 @@
 # Structure
 
-BYTE NUMBER | BYTE TYPE
---- | ---
-00 | Always 0xFC
-01 | Get (0x42) or Set (0x62)
-02 | Always 0x01
-03 | Always 0x03 
-04 | Always 0x10
-05 | COMMAND SET
-06 | CONTROL BYTE 1
-07 | CONTROL BYTE 2
-08 | DATA
-09 | DATA
-10 | DATA
-11 | DATA
-12 | DATA
-13 | DATA
-14 | DATA
-15 | DATA
-16 | DATA
-17 | DATA
-18 | DATA
-19 | DATA
-20 | DATA
-21 | DATA
+BYTE NUMBER | BYTE TYPE | EXAMPLE
+--- | --- | ---
+00 | Always 0xFC | 0xFC
+01 | Get (0x42) or Set (0x62) | 0x42
+02 | Always 0x01 | 0x01
+03 | Always 0x03  | 0x03
+04 | Always 0x10 | 0x10
+05 | COMMAND SET | 0x01
+06 | CONTROL BYTE 1 | 0x01
+07 | CONTROL BYTE 2 | 0x00
+08 | DATA | 
+09 | DATA | 
+10 | DATA | 
+11 | DATA | 
+12 | DATA | 
+13 | DATA | 
+14 | DATA | 
+15 | DATA | 
+16 | DATA | 
+17 | DATA | 
+18 | DATA | 
+19 | DATA | 
+20 | DATA | 
+21 | DATA | 
 
 #Example packets
 
