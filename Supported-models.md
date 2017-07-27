@@ -27,7 +27,7 @@ The the following pins map between cn105 and cn100
 
 **Verify Voltages** <br/>
 CN105 | CN100 | Notes
---- | --- | --- 
+--- | --- | ---
 1 | NA | 12V, can be sourced from pin 3 of cn51 or pin 1 of cn52
 2 | 8 | GND
 3 | 1 | 5V
