@@ -23,6 +23,13 @@ It is also believed that units that support connection of a KumoCloud or MelClou
 
 **Note:** If your unit has cn105 port, it is most likely supported. If your unit has cn100 port, it may work as well. From the following supplement [PAC-IT51AD-E](http://meus1.mylinkdrive.com/files/PAC-IT51AD-E_Submittal.pdf) I see that
 The the following pins map between cn105 and cn100
-<table>
-<tr><td>Pin1: 12V</td><td></td><td></td></tr> 
-</table>
+
+
+**Verify Voltages**
+CN105 | CN100 | Notes
+--- | --- | --- 
+1 | NA | 12V, can be sourced from pin 3 of cn51 or pin 1 of cn52
+2 | 8 | GND
+3 | 1 | 5V
+4 | 5 | TX
+5 | 4 | RX
