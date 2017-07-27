@@ -20,3 +20,9 @@ Australia - [MSZ-GE35VAD](http://meus1.mylinkdrive.com/item/MSZ-GE06NA.html) <br
 It is also believed that units that support connection of a KumoCloud or MelCloud wifi device via cn105 or cn100(with adapter) work.
 [MelCloud List](http://innovations.mitsubishi-les.com/en/controls/wifi-adapter)
 [KumoCloud List](http://www.mitsubishicomfort.com/kumocloud/compatibility)
+
+**Note:** If your unit has cn105 port, it is most likely supported. If your unit has cn100 port, it may work as well. From the following supplement [PAC-IT51AD-E](http://meus1.mylinkdrive.com/files/PAC-IT51AD-E_Submittal.pdf) I see that
+The the following pins map between cn105 and cn100
+<table>
+<tr><td>Pin1: 12V</td><td></td><td></td></tr> 
+</table>
