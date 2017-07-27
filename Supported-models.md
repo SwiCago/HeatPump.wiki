@@ -10,8 +10,13 @@ North America - [MSZ-FH](http://meus1.mylinkdrive.com/item/MSZ-FH06NA.html) (Wal
 North America - [SEZ-KD](http://meus1.mylinkdrive.com/item/SEZ-KD09NA4R1.TH.html)  (Horizontal Ducted unit) <br/>
 North America - [MXZ-8C48NAHZ](http://meus1.mylinkdrive.com/item/MXZ-8C48NAHZ.html) (8 zone outdoor unit) <br/>
 
+Europe (UK) -  [MSZ-SF*VE](https://www.manualslib.com/manual/1077046/Mitsubishi-Electric-Msz-Sf25ve.html) (Wall unit) <br/>
 Europe (Spain) - [PEAD - RP100 - JA(L)](http://meus1.mylinkdrive.com/item/PEAD-A12AA7.html) (Horizontal Ducted Unit) <br/>
 
 Australia - [MSZ-GE80VA2](http://meus1.mylinkdrive.com/item/MSZ-GE06NA.html) (Wall unit) <br/>
 Australia - [MUZ-GE80VA2](http://meus1.mylinkdrive.com/item/MUZ-GE09NA.html) (Outdoor unit) <br/>
 Australia - [MSZ-GE35VAD](http://meus1.mylinkdrive.com/item/MSZ-GE06NA.html) <br/>
+
+It is also believed that units that support connection of a KumoCloud or MelCloud wifi device via cn105 or cn100(with adapter) work.
+[MelCloud List](http://innovations.mitsubishi-les.com/en/controls/wifi-adapter)
+[KumoCloud List](http://www.mitsubishicomfort.com/kumocloud/compatibility)
