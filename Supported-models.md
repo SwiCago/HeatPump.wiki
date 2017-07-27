@@ -25,7 +25,7 @@ It is also believed that units that support connection of a KumoCloud or MelClou
 The the following pins map between cn105 and cn100
 
 
-**Verify Voltages**
+**Verify Voltages** <br/>
 CN105 | CN100 | Notes
 --- | --- | --- 
 1 | NA | 12V, can be sourced from pin 3 of cn51 or pin 1 of cn52
