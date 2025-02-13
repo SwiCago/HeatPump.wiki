@@ -5,17 +5,17 @@ Here are a list that are 100% known to work. Other most likely work as well. If 
 The following webpage may help find your exact unit type
 http://meus1.mylinkdrive.com/index.html
 
-North America - [MSZ-GL](http://meus1.mylinkdrive.com/item/MSZ-GL06NA-U1.html) (Wall Unit) <br/>
-North America - [MSZ-FH](http://meus1.mylinkdrive.com/item/MSZ-FH06NA.html) (Wall unit) <br/>
-North America - [SEZ-KD](http://meus1.mylinkdrive.com/item/SEZ-KD09NA4R1.TH.html)  (Horizontal Ducted unit) <br/>
-North America - [MXZ-8C48NAHZ](http://meus1.mylinkdrive.com/item/MXZ-8C48NAHZ.html) (8 zone outdoor unit) <br/>
+North America - MSZ-GL (Wall Unit) <br/>
+North America - MSZ-FH (Wall unit) <br/>
+North America - SEZ-KD (Horizontal Ducted unit) <br/>
+North America - MXZ-8C48NAHZ) (8 zone outdoor unit) <br/>
 
-Europe (UK,Italy) -  [MSZ-SF*VE*](https://www.manualslib.com/manual/1077046/Mitsubishi-Electric-Msz-Sf25ve.html) (Wall unit) <br/>
-Europe (Spain) - [PEAD - RP100 - JA(L)](http://meus1.mylinkdrive.com/item/PEAD-A12AA7.html) (Horizontal Ducted Unit) <br/>
+Europe (UK,Italy) -  MSZ-SF*VE* (Wall unit) <br/>
+Europe (Spain) - PEAD - RP100 - JA(L) (Horizontal Ducted Unit) <br/>
 
-Australia - [MSZ-GE80VA2](http://meus1.mylinkdrive.com/item/MSZ-GE06NA.html) (Wall unit) <br/>
-Australia - [MUZ-GE80VA2](http://meus1.mylinkdrive.com/item/MUZ-GE09NA.html) (Outdoor unit) <br/>
-Australia - [MSZ-GE35VAD](http://meus1.mylinkdrive.com/item/MSZ-GE06NA.html) <br/>
+Australia - MSZ-GE80VA2 (Wall unit) <br/>
+Australia - MUZ-GE80VA2 (Outdoor unit) <br/>
+Australia - MSZ-GE35VAD <br/>
 
 It is also believed that units that support connection of a KumoCloud or MelCloud wifi device via cn105 or cn100(with adapter) work.
 [MelCloud List](http://innovations.mitsubishi-les.com/en/controls/wifi-adapter)
