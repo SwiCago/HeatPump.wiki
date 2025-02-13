@@ -18,8 +18,6 @@ Australia - MUZ-GE80VA2 (Outdoor unit) <br/>
 Australia - MSZ-GE35VAD <br/>
 
 It is also believed that units that support connection of a KumoCloud or MelCloud wifi device via cn105 or cn100(with adapter) work.
-[MelCloud List](http://innovations.mitsubishi-les.com/en/controls/wifi-adapter)
-[KumoCloud List](http://www.mitsubishicomfort.com/kumocloud/compatibility)
 
 **Note:** If your unit has cn105 port, it is most likely supported. If your unit has cn100 port, it may work as well. From the following supplement PAC-IT51AD-E I see that
 The the following pins map between cn105 and cn100. This is an adapter used for [MHK-1](https://nonul.mylinkdrive.com/item/MHK1.html)
